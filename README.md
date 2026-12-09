@@ -6,7 +6,7 @@ An executive-level HR analytics dashboard that tracks headcount, attrition, tenu
 
 ## **Dashboard Preview**
 
-![Dashboard Screenshot](https://github.com/YOUR-USERNAME/YOUR-REPO/blob/main/HR_Executive_Overview.png)
+![Dashboard Screenshot](https://github.com/AdeniyiEmmanuel1/MERIDANHR_ANALYTICS/blob/main/docs/meridan%20HR%20DASHBOARD.png)
 
 ------------------------------------------------------------------
 
